@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Dose Shelf</title>
+  <style>
+    :root {
+      --bg: #f7faf9;
+      --card: #ffffff;
+      --text: #1b2a29;
+      --muted: #526664;
+      --accent: #0f766e;
+      --accent-soft: #e6f4f1;
+      --border: #dce7e5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      color: var(--accent);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0 0 16px;
+    }
+    .lang-nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .lang-nav a {
+      text-decoration: none;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+    .lang-nav a:hover {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    section.policy {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin-top: 0;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--accent-soft);
+      color: var(--accent);
+      font-size: 1.35rem;
+    }
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+    p, li {
+      font-size: 0.97rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .highlight {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 14px 0;
+    }
+    a {
+      color: var(--accent);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Dose Shelf – Privacy Policy / Polityka prywatności</h1>
+      <p class="meta">
+        App ID: <code>home.aid.doseshelf</code> &middot;
+        Developer: <strong>HomeAid</strong> &middot;
+        Effective date / Data obowiązywania: <strong>2026-12-18</strong>
+      </p>
+      <nav class="lang-nav">
+        <a href="#en">English version</a>
+        <a href="#pl">Wersja polska</a>
+      </nav>
+    </header>
+
+    <section id="en" class="policy" lang="en">
+      <h2>Privacy Policy (English)</h2>
+
+      <div class="highlight">
+        <strong>Summary:</strong> Dose Shelf is an offline-first application. We do not collect, store, sell, or share your personal or health-related data on external servers. All medication records remain locally on your device.
+      </div>
+
+      <h3>1. Data Controller &amp; Contact</h3>
+      <p>
+        Dose Shelf (package ID: <code>home.aid.doseshelf</code>) is developed and maintained by <strong>HomeAid</strong>.
+        If you have any questions about this Privacy Policy, please contact us at:
+        <a href="mailto:homeaid.support@gmail.com">homeaid.support@gmail.com</a>.
+      </p>
+
+      <h3>2. Data Stored Locally on Your Device</h3>
+      <p>
+        Dose Shelf does not require account registration and does not operate any backend servers. All information you enter into the app—such as medication names, dosages, quantities, expiration dates, barcode/serial numbers, notes, dosing schedules, and dependent profile names—is stored exclusively in local storage on your device.
+      </p>
+      <p>
+        The developer has no access to your medication list or any other data stored in the app.
+      </p>
+
+      <h3>3. No Analytics, No Advertising, No Tracking</h3>
+      <p>
+        Dose Shelf contains no third-party advertising SDKs, no behavioral analytics, and no cross-app tracking tools.
+      </p>
+
+      <h3>4. App Permissions &amp; How They Are Used</h3>
+      <ul>
+        <li>
+          <strong>Camera (<code>android.permission.CAMERA</code>):</strong> Used strictly on-device when you choose to scan 1D or 2D (GS1 DataMatrix) barcodes on medication packages. Barcode recognition runs locally using Google ML Kit on-device barcode scanning. No images or video frames are saved, uploaded, or transmitted to the developer.
+        </li>
+        <li>
+          <strong>Notifications &amp; Boot Receiver (<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>):</strong> Used solely to deliver local reminders on your device (such as expiration warnings, dose reminders, and backup reminders) and to restore scheduled reminders after your device restarts.
+        </li>
+      </ul>
+
+      <h3>5. Optional Features &amp; External Actions</h3>
+      <ul>
+        <li>
+          <strong>SMS Reminders:</strong> Dose Shelf does not request permission to send or read SMS messages automatically. When you trigger an SMS reminder, the app simply opens your device's default messaging app with pre-filled text so you can review and decide whether to send it yourself.
+        </li>
+        <li>
+          <strong>Medication Leaflet Search:</strong> If you choose to look up a medication leaflet, the app opens your default web browser with a web search query. Any activity in the browser is governed by your browser and search engine provider's privacy policy.
+        </li>
+        <li>
+          <strong>Backup &amp; Restore:</strong> You may optionally export or import your local database file to/from a location you select on your device or cloud storage via Android's system file picker. Standard Android device backup (<code>allowBackup</code>) may also apply depending on your Android system settings.
+        </li>
+      </ul>
+
+      <h3>6. In-App Purchases (Google Play Billing)</h3>
+      <p>
+        Dose Shelf offers an optional one-time in-app purchase (<strong>Dose Shelf +</strong>) processed exclusively through <strong>Google Play Billing</strong>. We do not receive or store your credit card or payment details. Payment processing is handled directly by Google LLC in accordance with the
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+        The app only receives purchase entitlement status from Google Play to unlock purchased features locally.
+      </p>
+
+      <h3>7. Data Deletion</h3>
+      <p>
+        Because all app data is stored locally on your device, you have full control over it. You can delete individual entries inside the app, clear the app's storage in Android system settings, or uninstall the app to permanently remove all local data (excluding any backup files you manually exported).
+      </p>
+
+      <h3>8. Children's Privacy</h3>
+      <p>
+        Dose Shelf is designed for adults managing household medications (including tracking medicines for family members). The app is not directed at children under 13 (or the applicable age of digital consent in your country), and we do not knowingly collect personal information from children.
+      </p>
+
+      <h3>9. Medical Disclaimer</h3>
+      <p>
+        Dose Shelf is a personal organization tool and is not a medical device. It does not provide medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional or pharmacist regarding medications and dosages.
+      </p>
+
+      <h3>10. Changes to This Privacy Policy</h3>
+      <p>
+        We may update this Privacy Policy from time to time if new features are added. Any changes will be posted on this page with an updated effective date.
+      </p>
+    </section>
+
+    <section id="pl" class="policy" lang="pl">
+      <h2>Polityka prywatności (Polski)</h2>
+
+      <div class="highlight">
+        <strong>W skrócie:</strong> Dose Shelf to aplikacja działająca w trybie offline. Nie zbieramy, nie przechowujemy na zewnętrznych serwerach, nie sprzedajemy ani nie udostępniamy Twoich danych osobowych ani zdrowotnych. Wszystkie wpisy o lekach pozostają wyłącznie na Twoim urządzeniu.
+      </div>
+
+      <h3>1. Administrator i kontakt</h3>
+      <p>
+        Twórcą aplikacji Dose Shelf (identyfikator pakietu: <code>home.aid.doseshelf</code>) jest <strong>HomeAid</strong>.
+        W sprawach dotyczących prywatności i działania aplikacji możesz skontaktować się pod adresem e-mail:
+        <a href="mailto:homeaid.support@gmail.com">homeaid.support@gmail.com</a>.
+      </p>
+
+      <h3>2. Dane przechowywane lokalnie na urządzeniu</h3>
+      <p>
+        Aplikacja Dose Shelf nie wymaga zakładania konta i nie korzysta z własnych serwerów. Wszystkie informacje wprowadzone przez użytkownika — takie jak nazwy leków, dawki, ilości, daty ważności, kody kreskowe i numery seryjne opakowań, notatki, harmonogramy przyjmowania leków oraz profile domowników — są zapisywane wyłącznie w pamięci lokalnej urządzenia.
+      </p>
+      <p>
+        Twórca aplikacji nie ma dostępu do Twojej listy leków ani żadnych innych danych zapisanych w aplikacji.
+      </p>
+
+      <h3>3. Brak reklam, analityki i śledzenia</h3>
+      <p>
+        Dose Shelf nie zawiera reklam, zewnętrznych narzędzi analitycznych ani mechanizmów śledzących użytkownika między aplikacjami.
+      </p>
+
+      <h3>4. Uprawnienia aplikacji i cel ich użycia</h3>
+      <ul>
+        <li>
+          <strong>Aparat (<code>android.permission.CAMERA</code>):</strong> Wykorzystywany wyłącznie lokalnie na urządzeniu w momencie, gdy użytkownik uruchamia skaner kodów kreskowych 1D lub 2D (GS1 DataMatrix) z opakowań leków. Rozpoznawanie kodów odbywa się w trybie offline za pomocą biblioteki Google ML Kit. Obraz z aparatu nie jest zapisywany ani przesyłany do twórcy aplikacji.
+        </li>
+        <li>
+          <strong>Powiadomienia i uruchamianie po restarcie (<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>):</strong> Wykorzystywane wyłącznie do wyświetlania lokalnych przypomnień (o zbliżającym się terminie ważności, porze przyjęcia leku lub kopii zapasowej) oraz do ich ponownego zaplanowania po ponownym uruchomieniu telefonu.
+        </li>
+      </ul>
+
+      <h3>5. Funkcje opcjonalne i działania zewnętrzne</h3>
+      <ul>
+        <li>
+          <strong>Przypomnienia SMS:</strong> Aplikacja nie prosi o uprawnienia do samodzielnego wysyłania ani czytania wiadomości SMS. Po wybraniu opcji przypomnienia SMS aplikacja otwiera domyślny program do wiadomości na telefonie z gotową treścią — użytkownik sam sprawdza i wysyła wiadomość.
+        </li>
+        <li>
+          <strong>Wyszukiwanie ulotki leku:</strong> Wybranie opcji wyszukania ulotki otwiera domyślną przeglądarkę internetową z zapytaniem w wyszukiwarce. Korzystanie z przeglądarki podlega polityce prywatności dostawcy przeglądarki i wyszukiwarki.
+        </li>
+        <li>
+          <strong>Kopia zapasowa i przywracanie:</strong> Użytkownik może opcjonalnie wyeksportować lub zaimportować lokalny plik kopii zapasowej w wybranym przez siebie miejscu za pomocą systemowego okna wyboru plików Androida. W zależności od ustawień systemu Android zastosowanie może mieć również standardowa kopia zapasowa systemu (<code>allowBackup</code>).
+        </li>
+      </ul>
+
+      <h3>6. Zakupy w aplikacji (Google Play Billing)</h3>
+      <p>
+        Aplikacja oferuje opcjonalny, jednorazowy zakup w aplikacji (<strong>Dose Shelf +</strong>) realizowany wyłącznie za pośrednictwem systemu <strong>Google Play Billing</strong>. Twórca aplikacji nie otrzymuje ani nie przechowuje danych karty płatniczej ani szczegółów płatności — obsługuje je bezpośrednio Google LLC zgodnie z
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Polityką prywatności Google</a>.
+        Aplikacja otrzymuje z Google Play wyłącznie informację o statusie uprawnień zakupu w celu lokalnego odblokowania funkcji Plus.
+      </p>
+
+      <h3>7. Usuwanie danych</h3>
+      <p>
+        Ponieważ wszystkie dane przechowywane są wyłącznie lokalnie, użytkownik ma nad nimi pełną kontrolę. Możesz usunąć pojedyncze wpisy w aplikacji, wyczyścić pamięć aplikacji w ustawieniach Androida lub odinstalować aplikację, co trwale usunie lokalne dane (z wyjątkiem plików kopii zapasowych zapisanych wcześniej ręcznie przez użytkownika).
+      </p>
+
+      <h3>8. Prywatność dzieci</h3>
+      <p>
+        Dose Shelf jest narzędziem przeznaczonym dla osób dorosłych zarządzających domową apteczką (w tym lekami członków rodziny). Aplikacja nie jest kierowana do dzieci poniżej 13. roku życia (lub innego progu wiekowego obowiązującego w danym kraju) i nie gromadzi świadomie danych dzieci.
+      </p>
+
+      <h3>9. Zastrzeżenie medyczne</h3>
+      <p>
+        Dose Shelf jest wyłącznie prywatnym organizerem i nie stanowi wyrobu medycznego ani źródła porad medycznych. W sprawach dotyczących dawkowania i stosowania leków należy zawsze konsultować się z lekarzem lub farmaceutą.
+      </p>
+
+      <h3>10. Zmiany w Polityce prywatności</h3>
+      <p>
+        Polityka prywatności może być okresowo aktualizowana w przypadku dodania nowych funkcji aplikacji. Aktualna wersja jest zawsze publikowana na tej stronie wraz z nową datą obowiązywania.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 HomeAid &middot; Dose Shelf &middot; <a href="mailto:homeaid.support@gmail.com">homeaid.support@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
